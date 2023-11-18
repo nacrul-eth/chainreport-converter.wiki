@@ -2,7 +2,7 @@ The following assumptions were made for parsing the Hi-Statement file:
 Classification is done via the description column (the only consistently available column in this mess).
 
 | chain.report-Transaction | Hi-Description | Issues |
-|-----------|-----------|
+|-----------|-----------|-----------|
 | Cashback | 'HI rebate' | - |
 | Deposit | 'Crypto deposit', 'crypto receive', 'Crypto purchase' | - |
 | Staking | 'Crypto staking yields （HI）' | - |

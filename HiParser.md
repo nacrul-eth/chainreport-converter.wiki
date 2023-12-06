@@ -9,7 +9,7 @@ Classification is done via the description column (the only consistently availab
 | Withdrawal | 'crypto send', 'Crypto withdraw' | The amount is always 0 and has to be fixed manually |
 | Referral | 'HI referrer reward', 'HI referrer rebate' | - |
 | Trade | 'buy Vault HI' + 'buy HI paid', 'Dust to HI' | - |
-| Payment | 'Card consume', 'convert' | no Euro amount included in Hi export |
+| Payment | 'convert' | no Euro amount included in Hi export |
 | Airdrop | 'crypto cashhash redeem' | | 
 
 The following transactions are not included in the final chain.report file:
@@ -18,4 +18,12 @@ The following transactions are not included in the final chain.report file:
 | 'Vault HI daily release' | This is only releasing Hi from Vault into flexible. No change in money |
 | 'Crypto earning stake' | This moves crypto into staking |
 | 'Crypto earning release' | This moves crypto out of staking |
+| 'Card refund' | Card refund, no Fiat tracking |
+| 'Card consume' | Card transaction, no Fiat tracking |
+| 'Fiat deposit（IBAN）' | Deposit of Fiat, no Fiat tracking |
+| 'Fiat withdraw (IBAN)' | Withdrawal of Fiat, no Fiat tracking |
+| 'Fiat deposit （BankTransfer）' | Deposit of Fiat, no Fiat tracking |
+| 'Yields' | Fiat yields, no Fiat tracking |
+| 'crypto transfer to trading' | Internal transaction |
+| 'crypto transfer to flexible' | Internal transaction |
 

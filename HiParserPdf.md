@@ -10,7 +10,7 @@ Classification is done via the description column (the only consistently availab
 | Referral | 'HI referrer reward', 'HI referrer rebate' | - |
 | Trade | 'buy Vault HI' + 'buy HI paid', 'Dust to HI' | - |
 | Payment | 'convert' | no Euro amount included in Hi export |
-| Airdrop | 'crypto cashhash redeem' | | 
+| Other_Income | 'crypto cashhash redeem' | | 
 
 The following transactions are not included in the final chain.report file:
 | chain.report-Transaction | Hi-Description |

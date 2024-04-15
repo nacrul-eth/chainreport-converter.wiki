@@ -10,7 +10,7 @@ Classification is done via the description column (the only consistently availab
 | Referral | 'HI referrer reward', 'HI referrer rebate' | - |
 | Trade | 'buy Vault HI' + 'buy HI paid', 'Dust to HI' | - |
 | Payment | 'convert' | no Euro amount included in Hi export |
-| Other_Income | 'crypto cashhash redeem' | | 
+| Other_Income | 'Yields', 'crypto cashhash redeem' | | 
 
 The following transactions are not included in the final chain.report file:
 | chain.report-Transaction | Hi-Description |
@@ -23,7 +23,6 @@ The following transactions are not included in the final chain.report file:
 | 'Fiat deposit（IBAN）' | Deposit of Fiat, no Fiat tracking |
 | 'Fiat withdraw (IBAN)' | Withdrawal of Fiat, no Fiat tracking |
 | 'Fiat deposit （BankTransfer）' | Deposit of Fiat, no Fiat tracking |
-| 'Yields' | Fiat yields, no Fiat tracking |
 | 'crypto transfer to trading' | Internal transaction |
 | 'crypto transfer to flexible' | Internal transaction |
 
